@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SOS Cantina Tech — seu intervalo mais gostoso começa aqui.">
+  <title>SOS Cantina Tech | Seu intervalo mais gostoso</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="top-strip">
+    ⚡ Peça antes do sinal bater e retire <strong>sem pegar fila</strong> no balcão!
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <div class="brand-mark">🍔</div>
+        <div class="brand-name">SOS <span>Cantina</span></div>
+      </a>
+      <nav class="main-nav">
+        <a href="#promos">Combos</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#info">Horários</a>
+      </nav>
+      <a href="#cardapio" class="header-cart">
+        Sacola <span id="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-panel">
+          <div>
+            <p class="eyebrow">Intervalo sem estresse</p>
+            <h1>Seu lanche pronto <em>antes</em> do sinal.</h1>
+            <p class="hero-copy">Escolha seus favoritos, faça o pedido pelo celular e passe direto no balcão expresso.</p>
+            <div>
+              <a href="#cardapio" class="button button-primary">Ver cardápio</a>
+              <a href="#promos" class="button button-light">Combos do dia</a>
+            </div>
+          </div>
+          <div class="hero-art">
+            <div class="food-orbit">
+              <span class="food-emoji">🥪</span>
+            </div>
+            <div class="floating-note">⏱️ Retirada em <span>3 min</span></div>
+          </div>
+        </div>
+
+        <div class="quick-benefits">
+          <div class="benefit">
+            <div class="benefit-icon">⚡</div>
+            <div>
+              <strong>Zero fila no recreio</strong>
+              <small>Balcão exclusivo para pedidos online</small>
+            </div>
+          </div>
+          <div class="benefit">
+            <div class="benefit-icon">🥐</div>
+            <div>
+              <strong>Fornada quentinha</strong>
+              <small>Salgados assados a cada turno</small>
+            </div>
+          </div>
+          <div class="benefit">
+            <div class="benefit-icon">💳</div>
+            <div>
+              <strong>Pix ou Cartão</strong>
+              <small>Pagamento rápido direto no app</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="promos" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <h2>Combos do Intervalo</h2>
+            <p>Os mais pedidos da galera com preço especial.</p>
+          </div>
+        </div>
+
+        <div class="promo-grid">
+          <article class="promo-card">
+            <div class="promo-text">
+              <span class="promo-tag">MAIS VENDIDO</span>
+              <h3>Combo Salgado + Suco</h3>
+              <p>1 salgado assado à escolha + suco natural 300ml gelado.</p>
+              <div class="promo-price">R$ 11,90</div>
+            </div>
+            <div class="promo-art">🥟</div>
+          </article>
+
+          <article class="promo-card">
+            <div class="promo-text">
+              <span class="promo-tag">ENERGIA EXTRA</span>
+              <h3>Combo Natural Fit</h3>
+              <p>Sanduíche natural de frango + água de coco ou chá gelado.</p>
+              <div class="promo-price">R$ 14,50</div>
+            </div>
+            <div class="promo-art">🥗</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cardapio" class="section section-white">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <h2>Cardápio Completo</h2>
+            <p>Tudo fresquinho esperando pelo seu intervalo.</p>
+          </div>
+        </div>
+
+        <div class="menu-tools">
+          <div class="category-pills">
+            <a href="#salgados">Todos</a>
+            <a href="#salgados">Salgados</a>
+            <a href="#bebidas">Bebidas</a>
+            <a href="#doces">Doces</a>
+          </div>
+          <form class="search-box" onsubmit="return false;">
+            <input type="search" id="search-input" placeholder="Buscar lanche ou bebida...">
+            <button type="submit">🔍</button>
+          </form>
+        </div>
+
+        <div id="salgados" class="category-block">
+          <div class="category-title">
+            <h3>Salgados & Lanches</h3>
+            <span class="category-badge">Quentinhos</span>
+          </div>
+          <div class="products-grid">
+            <article class="product-card">
+              <div>
+                <div class="product-thumb">🥐</div>
+                <h4>Joelho de Queijo e Presunto</h4>
+                <p>Massa fofinha assada na hora com muito recheio e orégano.</p>
+              </div>
+              <div class="product-footer">
+                <span class="price">R$ 7,50</span>
+                <button class="add-btn">+ Adicionar</button>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div>
+                <div class="product-thumb">🍗</div>
+                <h4>Coxinha de Frango c/ Catupiry</h4>
+                <p>Crocante por fora, cremosa por dentro. Clássico da cantina.</p>
+              </div>
+              <div class="product-footer">
+                <span class="price">R$ 7,00</span>
+                <button class="add-btn">+ Adicionar</button>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div>
+                <div class="product-thumb">🧀</div>
+                <h4>Pão de Queijo Mineiro (Grande)</h4>
+                <p>Receita tradicional com queijo meia cura derretido.</p>
+              </div>
+              <div class="product-footer">
+                <span class="price">R$ 5,50</span>
+                <button class="add-btn">+ Adicionar</button>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div>
+                <div class="product-thumb">🥪</div>
+                <h4>Misto Quente na Chapa</h4>
+                <p>Pão de forma tostado na manteiga com presunto e mussarela.</p>
+              </div>
+              <div class="product-footer">
+                <span class="price">R$ 8,00</span>
+                <button class="add-btn">+ Adicionar</button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div id="bebidas" class="category-block">
+          <div class="category-title">
+            <h3>Bebidas Geladas</h3>
+            <span class="category-badge">Refrescantes</span>
+          </div>
+          <div class="products-grid">
+            <article class="product-card">
+              <div>
+                <div class="product-thumb">🍊</div>
+                <h4>Suco Natural de Laranja 300ml</h4>
+                <p>Espremido na hora, sem adição de conservantes.</p>
+              </div>
+              <div class="product-footer">
+                <span class="price">R$ 6,50</span>
+                <button class="add-btn">+ Adicionar</button>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div>
+                <div class="product-thumb">🥤</div>
+                <h4>Guaravita / Refresco 290ml</h4>
+                <p>Bem gelado para acompanhar qualquer salgado.</p>
+              </div>
+              <div class="product-footer">
+                <span class="price">R$ 3,50</span>
+                <button class="add-btn">+ Adicionar</button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div id="doces" class="category-block">
+          <div class="category-title">
+            <h3>Doces & Sobremesas</h3>
+            <span class="category-badge">Para adoçar</span>
+          </div>
+          <div class="products-grid">
+            <article class="product-card">
+              <div>
+                <div class="product-thumb">🍫</div>
+                <h4>Brigadeiro Gourmet</h4>
+                <p>Feito com chocolate nobre 50% cacau e granulado belga.</p>
+              </div>
+              <div class="product-footer">
+                <span class="price">R$ 4,50</span>
+                <button class="add-btn">+ Adicionar</button>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div>
+                <div class="product-thumb">🍪</div>
+                <h4>Cookie Gotas de Chocolate</h4>
+                <p>Crocante nas bordas e macio no centro, assado no dia.</p>
+              </div>
+              <div class="product-footer">
+                <span class="price">R$ 6,00</span>
+                <button class="add-btn">+ Adicionar</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="info" class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <strong>🍔 SOS Cantina Tech</strong>
+          <p>Tecnologia e sabor para transformar o seu intervalo na melhor hora do dia.</p>
+        </div>
+        <div class="footer-info">
+          <h4>Horário de Funcionamento</h4>
+          <p>Segunda a Sexta: 07h00 às 22h00</p>
+          <p>Pátio Central — Bloco B</p>
+        </div>
+      </div>
+      <div class="footer-copy">
+        © 2026 SOS Cantina Tech. Todos os direitos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
